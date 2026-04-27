@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://melhorbolao.app.br//$1"
+      "destination": "https://melhorbolaocopa2026.vercel.app/$1"
     }
   ]
 }
